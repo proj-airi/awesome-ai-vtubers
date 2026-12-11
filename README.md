@@ -112,6 +112,10 @@
   GPT chat with emotional expressions.
 
   - Demo video: https://www.bilibili.com/video/BV1hW3LzGEz7/
+
+- [livliv-dev/player](https://github.com/livliv-dev/player)
+
+  Lightweight WebGL2 2.5D character player for the web (~57 KB gzipped, zero runtime dependencies) with audio/text lip sync, MediaPipe webcam face tracking, soft-part cheek-pinch physics, and a unified API for LivLiv, VRM, PNGTuber, layered PSD, and Nano Banana 3 character packages (`@livliv-dev/player/import`). Ships with 23 starter characters and powers projects like [VTuber Stage](https://github.com/livliv-dev/vtuber-stage) and [AITuberKit](https://github.com/tegnike/aituber-kit). (Apache-2.0, TypeScript, WebGL2)
   
 ### M
 
