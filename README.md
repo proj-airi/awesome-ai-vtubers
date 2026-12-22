@@ -28,6 +28,7 @@
 
 - [A](#a)
 - [B](#b)
+- [C](#c)
 - [E](#e)
 - [G](#g)
 - [J](#j)
@@ -86,6 +87,14 @@
 
   Bella: 你的数字伴侣，正在唤醒
   Basically a Grok Companion recreation.
+
+### C
+
+- [Orange-CJ/CueTori](https://github.com/Orange-CJ/CueTori)
+
+  An open-source AI VTuber framework for Bilibili livestreaming. Features interruptible speech, playback-aware conversation memory, local CosyVoice3 synthesis, Live2D and PNG avatars, and a portable Windows build with offline rehearsal. (MIT, TypeScript, C++)
+
+  - Demo video: https://www.bilibili.com/video/BV1wCUxzSE9B/
 
 ### E
 
