@@ -161,6 +161,10 @@
 
   A local-first AI character companion, VTuber studio and approval-based desktop agent. Renders Live2D, PMX and VRM characters, tracks face and body from a webcam or phone, speaks with on-device TTS, and runs on a local LLM by default with an optional cloud fallback. Windows, Android and macOS. (GPL-3.0, Python, Unity, C#)
 
+- [founden-bot/sillytavern-vrm-animations](https://github.com/founden-bot/sillytavern-vrm-animations)
+
+  34 free CC0 VRM animations (`.vrma`) covering every emotion classification in SillyTavern's VRM extension plus idle and touch reactions, usable in any VRM 0.x/1.0 AI VTuber app that loads VRMA files (CC0, VRM Animation).
+
 - [PeterH0323/Streamer-Sales](https://github.com/PeterH0323/Streamer-Sales)
 
   Trending Selling LLM 🛒🎁, a selling LLM capable of explaining products based on the characteristics of the given product from the perspective of motivating the user's purchase intention. (AGPL, Python, Vue)
